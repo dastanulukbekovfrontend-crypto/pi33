@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body {
+    background: #f8f9fb;
+}
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+#TESTIMONIAL {
+    padding: 80px 0;
+    .TESTIMONIAL h4 {
+    width: 150px;
+    height: 40px;
+    border-radius: 30px;
+    padding-top: 20px;
+    color: #141414;
+    background-color: rgba(240, 231, 20, 0.2);
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 16px;
+
+}
+
+.TESTIMONIAL h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.TESTIMONIAL p {
+    color: #6b7280;
+}
+
+.client {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.clients {
+    background: #fff;
+    width: 32%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.avatar img {
+    width: 60px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+
+}
+
+
+.opis h2 {
+    font-size: 18px;
+    padding: 20px;
+}
+
+.opis h5 {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 15px;
+}
+
+.opis p {
+    font-size: 14px;
+    line-height: 22px;
+}
+}
+#hero5 {
+    padding: 80px 0;
+    .her {
+    width: 45%;
+    }
+
+.non {
+    background: #fef3c7;
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    color: #12100e;
+    margin-bottom: 15px;
+}
+
+.nin {
+    font-size: 36px;
+    margin-bottom: 15px;
+    
+}
+
+.nic {
+    color: #6b7280;
+    margin-bottom: 25px;
+    
+}
+
+.her p {
+    margin-bottom: 10px;
+    p{
+        
+        ion-icon{
+        
+        }
+    }
+}
+.bob{
+    padding: 10px;
+}
+.did{
+    padding: 5px;
+}
+.fif{
+    padding: 5px;
+}
+
+}
+#did {
+    padding-bottom: 80px;
+    position: absolute;
+    top: 820px;
+    left: 700px;
+    .did {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.Football {
+    background: #0f172a;
+    width: 420px;
+    padding: 40px;
+    border-radius: 14px;
+}
+
+.Football label {
+    display: block;
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.Football input,
+.Football textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #334155;
+    color: #fff;
+    margin-bottom: 20px;
+    padding: 8px 0;
+}
+
+.Football button {
+    width: 180px;
+    height: 50px;
+    background: rgba(240, 231, 20, 1);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+}
+#footer{
+.footer {
+    margin-top: 200px;
+    width: 100%;
+    background: linear-gradient(180deg, #0b1323, #070c18);
+    display: flex;
+    justify-content: center;
+}
+
+.footers {
+    width: 1280px;
+    height: 208px;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1.3fr;
+    gap: 40px;
+    padding: 40px 0;
+    color: #bfc6cc;
+    font-family: Arial, sans-serif;
+    
+}
+
+.footers h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.footers a {
+    display: block;
+    color: #bfc6cc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footers .biv h2 {
+    font-size: 24px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.footers .biv h2 span {
+    color: #f5e90a;
+}
+
+.footers .biv p {
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 260px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.socials span {
+    width: 28px;
+    height: 28px;
+    background: #f5e90a;
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.contact ion-icon {
+    color: #f5e90a;
+    font-size: 18px;
+}
+
+}
+.hed{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
